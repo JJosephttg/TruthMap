@@ -16,3 +16,4 @@ Considerations:
 
 - File structure, using folders and sub folders - Linking usually done through file paths
 - Tags - Autotag with words used, more accurate to language
+- Objects - Thinking about ideas as things, and links/relationships between them
